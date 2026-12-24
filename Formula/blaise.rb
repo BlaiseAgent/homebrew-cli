@@ -5,23 +5,23 @@ class Blaise < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/BlaiseAgent/cli/releases/download/v2026.11.1/blaise-2026.11.1-darwin-arm64.tar.gz"
-      sha256 "578775d1f58a0fc4b25596201fdc70c2c770ce96718174251142726e5c3f308e"
+      url "https://github.com/BlaiseAgent/cli/releases/download/v2026.12.1/blaise-2026.12.1-darwin-arm64.tar.gz"
+      sha256 "ff2ffd313605084139186123fde12024fe25cf55c9fb993c40956c9a03d581b1"
     end
     on_intel do
-      url "https://github.com/BlaiseAgent/cli/releases/download/v2026.11.1/blaise-2026.11.1-darwin-x64.tar.gz"
-      sha256 "13b008905c2792c38db573a5bfb4f04781b9ac9649ff6420d46af1ad01d8280f"
+      url "https://github.com/BlaiseAgent/cli/releases/download/v2026.12.1/blaise-2026.12.1-darwin-x64.tar.gz"
+      sha256 "389d7fc5bcde242787626fca62b32bd801faea1da62dbc224bf9966516edb4e5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BlaiseAgent/cli/releases/download/v2026.11.1/blaise-2026.11.1-linux-arm64.tar.gz"
-      sha256 "d5ff3e74ac5aebcafe052aea40c3a607b996229713f3daaa4d3bc7cb0d84a0da"
+      url "https://github.com/BlaiseAgent/cli/releases/download/v2026.12.1/blaise-2026.12.1-linux-arm64.tar.gz"
+      sha256 "e974886374b86d38a51eb1ab42a2fe2bfae2f966123f604e99a5c7834e042456"
     end
     on_intel do
-      url "https://github.com/BlaiseAgent/cli/releases/download/v2026.11.1/blaise-2026.11.1-linux-x64.tar.gz"
-      sha256 "a209efdcd057f3be9513a3c2fe117bf7a3e093b081184a5452705db917891e6f"
+      url "https://github.com/BlaiseAgent/cli/releases/download/v2026.12.1/blaise-2026.12.1-linux-x64.tar.gz"
+      sha256 "74d6d355eada5aa766523f3279aa4b9c9490561a0d076d517eb8f333def3827c"
     end
   end
 
